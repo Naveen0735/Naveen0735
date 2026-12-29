@@ -7,7 +7,13 @@
   <a href="https://www.linkedin.com/in/matta-naveen-4422a3262/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
 </p>
 
-<p align="center">Multi-Cloud Infrastructure Analyst Trainee at Cognizant, from Visakhapatnam. I also build web apps.</p>
+<p align="center">Multi-Cloud Infrastructure Analyst at Cognizant, from Visakhapatnam. Currently working on AWS cloud and its compute services, and building web apps.</p>
+
+## Featured Projects
+
+- **[RepoFinder](https://repofinder-murex.vercel.app/)** ([code](https://github.com/Naveen0735/Repofinder)) — Paste any public website URL to discover possible matching public GitHub repos with neutral reasons, confidence scores, and license badges.
+- **[WhatIfIPO](https://whatifipo.vercel.app/)** ([code](https://github.com/Naveen0735/WhatifIPO)) — Shows what an investment in an Indian IPO would be worth, with charts, image export, and upcoming IPO listings.
+- **[Streevastras](https://streevastras.vercel.app/)** — Website for a ladies clothing store built for a local brand vendor.
 
 ## Toolbox
 
